@@ -10,7 +10,7 @@ DB = "users.db"
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["https://my-app-frontend-zza7.onrender.com"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
